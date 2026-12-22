@@ -50,7 +50,7 @@
     "@semantic-release/npm": "13.1.4",
     "@semantic-release/release-notes-generator": "14.1.0",
     "@types/node": "18.19.130",
-    "bullmq": "^6.1.2",
+    "bullmq": "^6.9.0",
     "semantic-release": "25.0.3",
     "typedoc": "0.28.16",
     "typescript": "5.9.3"
@@ -58,13 +58,13 @@
   "resolutions": {
     "tar": "8.0.2",
     "cross-spawn": "7.1.1",
-    "**/@npmcli/arborist/minimatch": "11.0.8",
-    "**/@npmcli/map-workspaces/minimatch": "11.0.8",
-    "**/@tufjs/models/minimatch": "11.0.8",
-    "**/glob/minimatch": "11.0.8",
-    "**/ignore-walk/minimatch": "11.0.8",
-    "**/libnpmdiff/minimatch": "11.0.8",
-    "**/npm/minimatch": "11.0.8",
+    "**/@npmcli/arborist/minimatch": "11.0.10",
+    "**/@npmcli/map-workspaces/minimatch": "11.0.10",
+    "**/@tufjs/models/minimatch": "11.0.10",
+    "**/glob/minimatch": "11.0.10",
+    "**/ignore-walk/minimatch": "11.0.10",
+    "**/libnpmdiff/minimatch": "11.0.10",
+    "**/npm/minimatch": "11.0.10",
     "**/typedoc/minimatch/brace-expansion": "2.1.7",
     "**/@actions/http-client/undici": "6.29.1",
     "**/@semantic-release/github/undici": "7.30.1",
@@ -81,12 +81,13 @@
     "lodash": "4.18.0",
     "lodash-es": "4.18.0",
     "**/micromatch/picomatch": "2.3.2",
-    "**/tinyglobby/picomatch": "4.0.4"
+    "**/tinyglobby/picomatch": "4.0.4",
+    "http-cache-semantics": "4.3.0"
   },
   "overrides": {
     "tar": "8.0.2",
     "cross-spawn": "7.1.1",
-    "minimatch": "11.0.8",
+    "minimatch": "11.0.10",
     "typedoc": {
       "minimatch": "^9.0.5",
       "brace-expansion": "2.1.7"
@@ -114,7 +115,8 @@
     },
     "tinyglobby": {
       "picomatch": "4.0.4"
-    }
+    },
+    "http-cache-semantics": "4.3.0"
   },
   "config": {
     "commitizen": {
