@@ -1,3 +1,13 @@
+## [2.0.2](https://github.com/taskforcesh/bullmq-otel/compare/v2.0.1...v2.0.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** pin lodash to 4.18.1 to unbreak releases ([#33](https://github.com/taskforcesh/bullmq-otel/issues/33)) ([fb5362f](https://github.com/taskforcesh/bullmq-otel/commit/fb5362f4e30e54778cf28ec989aeebc43260d340)), closes [#202](https://github.com/taskforcesh/bullmq-otel/issues/202) [#30](https://github.com/taskforcesh/bullmq-otel/issues/30)
+* **deps:** remediate Vanta vulnerabilities ([#30](https://github.com/taskforcesh/bullmq-otel/issues/30)) ([322da2d](https://github.com/taskforcesh/bullmq-otel/commit/322da2d951712b4829ab8c1b9f94c3d5f058cb6c))
+* **deps:** remediate Vanta vulnerabilities ([#31](https://github.com/taskforcesh/bullmq-otel/issues/31)) ([542c698](https://github.com/taskforcesh/bullmq-otel/commit/542c698469311ed823ee4ae0235a23cb0a9d4eb1))
+* **deps:** remediate Vanta vulnerabilities ([#32](https://github.com/taskforcesh/bullmq-otel/issues/32)) ([70dbde3](https://github.com/taskforcesh/bullmq-otel/commit/70dbde38d15215eef243d29f7af72bdb30e10a82)), closes [#202](https://github.com/taskforcesh/bullmq-otel/issues/202)
+
 ## [2.0.1](https://github.com/taskforcesh/bullmq-otel/compare/v2.0.0...v2.0.1) (2026-08-18)
 
 
