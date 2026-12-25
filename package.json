@@ -89,7 +89,7 @@
     "cross-spawn": "7.1.1",
     "minimatch": "11.0.10",
     "typedoc": {
-      "minimatch": "^9.0.5",
+      "minimatch": "^11.0.0",
       "brace-expansion": "2.1.7"
     },
     "@actions/http-client": {
