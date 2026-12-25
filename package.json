@@ -65,7 +65,7 @@
     "**/ignore-walk/minimatch": "11.0.10",
     "**/libnpmdiff/minimatch": "11.0.10",
     "**/npm/minimatch": "11.0.10",
-    "**/typedoc/minimatch/brace-expansion": "2.1.7",
+    "**/typedoc/minimatch/brace-expansion": "2.1.8",
     "**/@actions/http-client/undici": "6.29.1",
     "**/@semantic-release/github/undici": "7.30.1",
     "postcss-selector-parser": "7.1.8",
@@ -90,7 +90,7 @@
     "minimatch": "11.0.10",
     "typedoc": {
       "minimatch": "^9.0.5",
-      "brace-expansion": "2.1.7"
+      "brace-expansion": "2.1.8"
     },
     "@actions/http-client": {
       "undici": "6.29.1"
