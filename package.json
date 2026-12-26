@@ -58,13 +58,13 @@
   "resolutions": {
     "tar": "8.0.2",
     "cross-spawn": "7.1.1",
-    "**/@npmcli/arborist/minimatch": "11.0.10",
-    "**/@npmcli/map-workspaces/minimatch": "11.0.10",
-    "**/@tufjs/models/minimatch": "11.0.10",
-    "**/glob/minimatch": "11.0.10",
-    "**/ignore-walk/minimatch": "11.0.10",
-    "**/libnpmdiff/minimatch": "11.0.10",
-    "**/npm/minimatch": "11.0.10",
+    "**/@npmcli/arborist/minimatch": "11.0.27",
+    "**/@npmcli/map-workspaces/minimatch": "11.0.27",
+    "**/@tufjs/models/minimatch": "11.0.27",
+    "**/glob/minimatch": "11.0.27",
+    "**/ignore-walk/minimatch": "11.0.27",
+    "**/libnpmdiff/minimatch": "11.0.27",
+    "**/npm/minimatch": "11.0.27",
     "**/typedoc/minimatch/brace-expansion": "2.1.7",
     "**/@actions/http-client/undici": "6.29.1",
     "**/@semantic-release/github/undici": "7.30.1",
@@ -87,7 +87,7 @@
   "overrides": {
     "tar": "8.0.2",
     "cross-spawn": "7.1.1",
-    "minimatch": "11.0.10",
+    "minimatch": "11.0.27",
     "typedoc": {
       "minimatch": "^9.0.5",
       "brace-expansion": "2.1.7"
