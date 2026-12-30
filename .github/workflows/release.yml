@@ -30,7 +30,7 @@ jobs:
           node-version: lts/*
           cache: 'yarn'
       - name: Install dependencies Node
-        run: npm install --frozen-lockfile --non-interactive
+        run: yarn install --frozen-lockfile --non-interactive
       - run: npm run build
       - name: Release Node
         env:
