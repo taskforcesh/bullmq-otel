@@ -57,7 +57,7 @@
   },
   "resolutions": {
     "tar": "8.2.2",
-    "cross-spawn": "7.1.1",
+    "cross-spawn": "7.1.2",
     "**/@npmcli/arborist/minimatch": "11.0.25",
     "**/@npmcli/map-workspaces/minimatch": "11.0.25",
     "**/@tufjs/models/minimatch": "11.0.25",
@@ -86,7 +86,7 @@
   },
   "overrides": {
     "tar": "8.2.2",
-    "cross-spawn": "7.1.1",
+    "cross-spawn": "7.1.2",
     "minimatch": "11.0.25",
     "typedoc": {
       "minimatch": "^9.0.5",
