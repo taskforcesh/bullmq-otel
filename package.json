@@ -52,7 +52,7 @@
     "@types/node": "18.19.130",
     "bullmq": "^6.9.0",
     "semantic-release": "25.0.3",
-    "typedoc": "0.28.16",
+    "typedoc": "0.28.20",
     "typescript": "5.9.3"
   },
   "resolutions": {
