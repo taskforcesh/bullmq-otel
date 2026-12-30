@@ -1,3 +1,10 @@
+## [2.0.4](https://github.com/taskforcesh/bullmq-otel/compare/v2.0.3...v2.0.4) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** remediate Vanta vulnerabilities ([#49](https://github.com/taskforcesh/bullmq-otel/issues/49)) ([33ff8a9](https://github.com/taskforcesh/bullmq-otel/commit/33ff8a966739ff271b0f8db09966de6211c3a14c)), closes [#202](https://github.com/taskforcesh/bullmq-otel/issues/202) [#30](https://github.com/taskforcesh/bullmq-otel/issues/30) [#204](https://github.com/taskforcesh/bullmq-otel/issues/204) [#206](https://github.com/taskforcesh/bullmq-otel/issues/206) [#48](https://github.com/taskforcesh/bullmq-otel/issues/48)
+
 ## [2.0.3](https://github.com/taskforcesh/bullmq-otel/compare/v2.0.2...v2.0.3) (2026-12-30)
 
 
