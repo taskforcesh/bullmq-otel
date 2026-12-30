@@ -56,7 +56,7 @@
     "typescript": "5.9.3"
   },
   "resolutions": {
-    "tar": "8.0.2",
+    "tar": "8.1.9",
     "cross-spawn": "7.1.1",
     "**/@npmcli/arborist/minimatch": "11.0.10",
     "**/@npmcli/map-workspaces/minimatch": "11.0.10",
@@ -85,7 +85,7 @@
     "http-cache-semantics": "4.3.0"
   },
   "overrides": {
-    "tar": "8.0.2",
+    "tar": "8.1.9",
     "cross-spawn": "7.1.1",
     "minimatch": "11.0.10",
     "typedoc": {
